@@ -1,6 +1,6 @@
 <h1 align="left">Hey there 👋</h1>
 
-<p align="left">I'm <b>Hanna Fadilah</b> — a curious mind and student from <b>Padang State University</b> 🌿</p>
+<p align="left">I'm <b>Hanna Fadilah</b> — a curious mind and student from <b>Padang State University</b> </p>
 
 ###
 
