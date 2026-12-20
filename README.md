@@ -1,47 +1,61 @@
-&#x20;\<div align="center">
+
+<div align="center">
 
 # Hanna Fadilah
 
-**Front-End Developer · Informatics Student**
+**Front-End Developer | Informatics Student**
 
-*Padang State University*
+Padang State University
 
-Creating thoughtful interfaces, exploring ideas,
-and turning little details into something meaningful.
+*Turning ideas into simple, beautiful digital experiences.*
 
-\</div>
+<img src="https://img.shields.io/badge/-%20%20%20-ead0dc?style=flat-square" width="100"/>
 
----
+</div>
 
-### About Me
+## About Me
 
-Hi! I'm Hanna, an Informatics student and Front-End Developer who enjoys bringing ideas to life through clean, user-friendly interfaces.
+Hello! I'm Hanna, an Informatics student with a passion for Front-End Development and UI/UX Design.
 
-I have an interest in web development and UI/UX design. I love exploring creative ideas, learning new technologies, and paying attention to the little details that make a digital experience better.
+I enjoy creating clean and intuitive interfaces, exploring creative ideas, and learning new technologies. I believe good design is not only about how things look, but also how they work.
 
-When I'm away from my screen, you'll probably find me listening to music, singing, or trying something new in the kitchen.
+- Currently studying Informatics at Padang State University
+- Focused on Front-End Development
+- Interested in UI/UX Design
+- Always curious to learn and create something new
 
-### Tech Stack & Tools
+## Tech Stack
 
-\<p>   \<img src="[https://img.shields.io/badge/HTML5-E8A6BC?style=flat-square&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E8A6BC?style=flat-square\&logo=html5\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/CSS3-E8A6BC?style=flat-square&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-E8A6BC?style=flat-square\&logo=css3\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/JavaScript-E8A6BC?style=flat-square&logo=javascript&logoColor=white](https://img.shields.io/badge/JavaScript-E8A6BC?style=flat-square\&logo=javascript\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/PHP-E8A6BC?style=flat-square&logo=php&logoColor=white](https://img.shields.io/badge/PHP-E8A6BC?style=flat-square\&logo=php\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/C-E8A6BC?style=flat-square&logo=c&logoColor=white](https://img.shields.io/badge/C-E8A6BC?style=flat-square\&logo=c\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Python-E8A6BC?style=flat-square&logo=python&logoColor=white](https://img.shields.io/badge/Python-E8A6BC?style=flat-square\&logo=python\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Kotlin-E8A6BC?style=flat-square&logo=kotlin&logoColor=white](https://img.shields.io/badge/Kotlin-E8A6BC?style=flat-square\&logo=kotlin\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Flutter-E8A6BC?style=flat-square&logo=flutter&logoColor=white](https://img.shields.io/badge/Flutter-E8A6BC?style=flat-square\&logo=flutter\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Canva-E8A6BC?style=flat-square&logo=canva&logoColor=white](https://img.shields.io/badge/Canva-E8A6BC?style=flat-square\&logo=canva\&logoColor=white)" /> \</p>
+<div align="center">
 
-### A Few Things I Love
+<img src="https://skillicons.dev/icons?i=html,css,js,php,c,python,kotlin,flutter,canva&theme=light" />
 
-- Music & singing
-- Cooking and trying new recipes
-- Design and creativity
-- Learning something new
+</div>
 
-### Let's Connect
+## GitHub Statistics
 
-\<p>
-&#x20; \<a href="YOUR_INSTAGRAM_LINK">Instagram\</a> ·
-&#x20; \<a href="YOUR_LINKEDIN_LINK">LinkedIn\</a> ·
-&#x20; \<a href="mailto\:YOUR_EMAIL">Email\</a>
-\</p>
+<div align="center">
 
-\<div align="center">
+<img height="160" src="https://github-readme-stats.vercel.app/api?username=nanaux&show_icons=true&hide_border=true&title_color=c48da5&icon_color=c48da5&text_color=999999&bg_color=ffffff" />
 
-*Making things with curiosity and a little bit of creativity.* ♡
+<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nanaux&layout=compact&hide_border=true&title_color=c48da5&text_color=999999&bg_color=ffffff" />
 
-\</div>
+</div>
+
+## Let's Connect
+
+<div align="center">
+
+<a href="YOUR_INSTAGRAM_LINK">
+<img src="https://img.shields.io/badge/Instagram-e8c5d4?style=for-the-badge&logo=instagram&logoColor=white"/>
+</a>
+
+<a href="mailto:YOUR_EMAIL">
+<img src="https://img.shields.io/badge/Email-e8c5d4?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+*Thank you for stopping by!*
+
+</div>
